@@ -1,0 +1,7 @@
+{
+  "name": "rrt-desktop",
+  "version": "2.0.0",
+  "private": true,
+  "description": "关系推理训练舱 · 无系统标题栏的桌面外壳",
+  "main": "main.js"
+}

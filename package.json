@@ -1,0 +1,17 @@
+{
+  "name": "relational-reasoning-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "description": "关系推理训练舱 —— 40 级控制变量难度、桌面式界面的本地认知训练程序",
+  "scripts": {
+    "start": "node server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "electron": "^45.1.0"
+  }
+}
